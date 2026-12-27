@@ -1,6 +1,6 @@
 ---
 id: https://w3id.org/nfdi-de/dcat-ap-plus/chemistry/
-version: "0.0.0.post439.dev0+fe267c9" # Managed by dynamic-versioning. Don't change this line!
+version: "0.0.0.post443.dev0+45f38bb" # Managed by dynamic-versioning. Don't change this line!
 name: chem-dcat-ap
 title: ChemDCAT-AP
 description: |-
